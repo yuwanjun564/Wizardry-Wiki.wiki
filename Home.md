@@ -6,7 +6,9 @@
 
 中文Wiki初版翻译完成时间：2020/03/23
 
-中文Wiki初版翻译贡献者：321yu_wango、AssassinSEAL、GCVillager、GXHurry、Hokorizero
+中文Wiki初版翻译贡献者：321yu_wango(RMA)、AssassinSEAL(RMA)、GCVillager(RMA)、GXHurry
+                       Hokorizero(NF)
+感谢Wiki初版翻译的全体成员对原有的汉语翻译不尽完美的地方进行了大量的校对，包括修改了众多前后名称不一致、语法出现错误以及机翻的地方！
 
 来自MCBBS群组：RMA(幽篁流觞)
 
