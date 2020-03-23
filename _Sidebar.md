@@ -1,4 +1,4 @@
-[![](https://github.com/yuwanjun564/Wizardry-Wiki/blob/master/images/misc/logo.png)](https://github.com/Electroblob77/Wizardry/wiki)
+[![](https://github.com/yuwanjun564/Wizardry-Wiki/blob/master/images/misc/logo.png)](https://github.com/yuwanjun564/Wizardry-Wiki/wiki)
 ### 游玩
 ![](https://github.com/Electroblob77/Wizardry/blob/1.12.2/src/main/resources/assets/ebwizardry/textures/items/wizard_handbook.png) **[[初窥门径|初窥门径]]**  
 ![](https://github.com/Electroblob77/Wizardry/blob/1.12.2/src/main/resources/assets/ebwizardry/textures/items/transportation_stone.png) [[方块|方块]]  
