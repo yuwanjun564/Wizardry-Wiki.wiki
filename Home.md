@@ -4,7 +4,7 @@
 
 本Wiki阐释了所有关于巫术学mod的事物，E.G.:游戏机制、方块、道具、法术、配置文件以及为附属mod开发者的指南。接下来就和我一起沉醉在巫术的世界里吧！点击下方图片跳转内容。
 
-中文Wiki初版翻译完成时间：2020/xx/xx
+中文Wiki初版翻译完成时间：2020/03/23
 
 中文Wiki初版翻译贡献者：321yu_wango、AssassinSEAL、GCVillager、GXHurry、Hokorizero
 
