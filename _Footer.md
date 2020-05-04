@@ -1,1 +1,1 @@
-© AssassinSEAL 2020. 在这里发布的所有翻译内容(不包含原创内容)未特别说明者，均允许转载，但需要[署名并以相同方式共享](https://www.creativecommons.org/licenses/by-sa/3.0/cn/legalcode)。
+© Electroblob 2018. 详细的许可信息可以在[许可协议](https://github.com/Electroblob77/Wizardry/blob/1.12.2/LICENSE.md)中找到。
