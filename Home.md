@@ -12,7 +12,7 @@
 
 来自MCBBS群组：RMA(幽篁流觞)
 
-| [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_getting_started.png)](https://github.com/Electroblob77/Wizardry/wiki/Getting-Started) | [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_spells.png)](https://github.com/Electroblob77/Wizardry/wiki/Spells) |
+| [![](https://github.com/Electroblob77/Wizardry-Wiki/blob/master/en_gb/images/banners/menu_getting_started.png)](https://github.com/Electroblob77/Wizardry-Wiki/blob/master/en_gb/images/banners/menu_spells.png)](https://github.com/Electroblob77/Wizardry/wiki/Spells) |
 |---|---|
 | [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_blocks.png)](https://github.com/Electroblob77/Wizardry/wiki/Blocks) | [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_items.png)](https://github.com/Electroblob77/Wizardry/wiki/Items) |
 | [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_mobs.png)](https://github.com/Electroblob77/Wizardry/wiki/Mobs) | [![](https://github.com/Electroblob77/Wizardry/wiki/images/banners/menu_structures.png)](https://github.com/Electroblob77/Wizardry/wiki/Structures) |
